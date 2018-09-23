@@ -1,8 +1,20 @@
+# Intro
+This handbook includes some basic information that each developer should follow.
+
+# Computer Setup
+
+We use Python 3 and virtualenv, refer to my post at https://medium.com/@HarryWang/how-to-setup-mac-for-python-development-37e5fd895151
+
+# Naming Conventions
+
+In general, let's follow PEP8: https://www.python.org/dev/peps/pep-0008/?#naming-conventions 
+
+One rule to remember and keep things easy: use `lower_case_with_underscores` for folder, file, function, and variable name.
+
 # Github Development Workflow
+
 All developers should follow the following steps when working on their features:
-## Why we use Git?
-- It gives every developer their own local copy of the entire project. This isolated environment lets each developer work independently of all other changes to a project—they can add commits to their local repository and completely forget about upstream developments
-- It gives you access to Git’s robust branching and merging model. Git branches are designed to be a fail-safe mechanism for integrating code and sharing changes between repositories.
+
 ## How it works
 The Centralized Workflow uses a central repository to serve as the single point-of-entry for all changes to the project. The default development branch is called master and all changes are committed into this branch.
 
