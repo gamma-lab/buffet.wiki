@@ -1,1 +1,1 @@
-Welcome to the buffet wiki!
+[Developer Handbook](https://github.com/gamma-lab/buffet/wiki/Developer-Handbook)
